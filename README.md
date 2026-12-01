@@ -26,7 +26,7 @@ drawing in this folder"*.
 The same agent checked a resort façade's GRC production drawing set (≈ 4,000 operations): sheet rules, rule checks and
 sheet captures across every panel drawing, instead of by eye.
 
-## What's inside (436 tools in the current build)
+## What's inside (478 tools on the live server; areas below counted from 436 tool declarations)
 
 | Area | Tools | Examples |
 |---|---:|---|
@@ -48,6 +48,8 @@ sheet captures across every panel drawing, instead of by eye.
 - **Checkpoints.** A copy of the drawing before a big change, listed and re-openable.
 - **It remembers its mistakes.** Errors carry a lesson the next time; rules you state are kept with `remember`.
 - **No AI needed twice.** A job that worked is saved as a script and re-run from the library.
+- **Headless batch.** A folder of drawings runs through several background AutoCADs (accoreconsole) at once, every check first, and it asks before any output would replace a file.
+- **Knows its AutoCAD.** It reads a DWG's release from the file itself and says the oldest AutoCAD each tool works in.
 - **Several AutoCADs, several drawings.** It always says which AutoCAD and which drawing it is working in.
 </details>
 

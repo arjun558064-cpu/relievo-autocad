@@ -23,7 +23,7 @@ drawing in this folder"*.
 | 4 | runs the same change over every drawing in the folder, closed ones included | `run_batch`, `batch_list_drawings` |
 | 5 | saves the steps as a tool, so next time it runs with no AI | `library_save_script`, `library_run` |
 
-The same agent checked a large GRC façade's production drawing set (≈ 4,000 operations): sheet rules, rule checks and
+The same agent checked the Wynn Al Marjan Island GRC façade's production drawing set (≈ 4,000 operations): sheet rules, rule checks and
 sheet captures across every panel drawing, instead of by eye.
 
 ## What's inside (478 tools on the live server; areas below counted from 436 tool declarations)
